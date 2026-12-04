@@ -1,3 +1,7 @@
+const carrinho = JSON.parse(
+    localStorage.getItem("carrinho")
+) || [];
+
 const listaProdutos = [
   // SALGADOS
   {

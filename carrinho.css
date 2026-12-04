@@ -1,0 +1,392 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background: linear-gradient(
+        90deg,
+        #171321 0%,
+        #241d36 50%,
+        #080808 100%
+    );
+    color: white;
+}
+
+
+
+
+main {
+    background: linear-gradient(
+        180deg,
+        #15111f 0%,
+        #171321 55%,
+        #080808 100%
+    );
+    padding: 13px;
+    min-height: 100vh;
+}
+
+header button{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+header h1{
+    font-size: 23px;
+}
+
+.voltar{
+    text-decoration: none;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.apagarCar{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+.produto1 {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background: linear-gradient(
+        135deg,
+        #302642 0%,
+        #211a2e 100%
+    );
+    border: 1px solid #514365;
+    padding: 10px;
+    border-radius: 16px;
+    margin-top: 20px;
+    position: relative;
+}
+
+
+.produto1 .remover-produto {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+
+    width: 28px;
+    height: 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #3b2b4e;
+    color: #d1c9de;
+    border: 1px solid #514365;
+    border-radius: 8px;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.produto1 .remover-produto:hover {
+    background-color: #290e49;
+    color: white;
+}
+
+
+
+.produto1 img{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.produto1 h1{
+    color: white;
+}
+
+.produto1{
+    color: rgb(206, 204, 204);
+}
+
+
+.preco p{
+    color: #7d4dd6;
+    font-weight: bold;
+}
+
+.quantidade{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.quantidade .mais{
+    padding: 2px 8px;
+    background-color: #363244;
+    color: rgb(206, 204, 204);
+    border: 1px solid #6e637d;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.quantidade .menos{
+    padding: 2px 8px;
+    background-color: #363244;
+    color: rgb(206, 204, 204);
+    border: 1px solid #6e637d;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.quantidade span{
+    color: white;
+}
+
+.rodape {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.detalhes {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    gap: 12px;
+}
+
+
+.subtotal {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(
+        135deg,
+        #211a2e 0%,
+        #15111f 100%
+    );
+    border: 1px solid #514365;
+    padding: 13px;
+    border-radius: 16px;
+    margin-top: 18px;
+    justify-content: space-between;
+    color: white;
+}
+
+.total {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background: linear-gradient(
+        135deg,
+        #292141 0%,
+        #1b1728 55%,
+        #080808 100%
+    );
+    border: 1px solid #6e637d;
+    padding: 35px;
+    border-radius: 16px;
+    margin-top: 18px;
+    justify-content: space-between;
+    color: white;
+}
+
+
+.total span{
+    color: #7d4dd6;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+
+
+.pedido {
+    border: 1px solid #6e637d;
+    border-radius: 25px;
+    margin-top: 50px;
+    padding: 30px 25px;
+    min-height: 100px;
+    background-color: #7d4dd6;
+    position: relative;
+    box-sizing: border-box;
+}
+
+/* Botão ocupa toda a caixa */
+.pedido button {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 25px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: transparent;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Texto centralizado */
+.pedido button h3 {
+    font-size: 25px;
+    color: white;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+/* Seta à direita */
+.pedido button i {
+    display: block;
+    margin-left: auto;
+    font-size: 25px;
+    font-weight: bold;
+    -webkit-text-stroke: 1.5px;
+    pointer-events: none;
+}
+ 
+
+/* =========================================
+   DEVFOOD — AJUSTES RESPONSIVOS DO CARRINHO
+   ========================================= */
+
+@media (max-width: 600px) {
+    #lista-produtos .produto1 {
+        align-items: center;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    #lista-produtos .produto1 > img {
+        width: 90px;
+        height: 90px;
+        flex: 0 0 90px;
+        object-fit: cover;
+    }
+
+    #lista-produtos .produto1 .detalhes {
+        flex: 1;
+        min-width: 0;
+        padding-right: 30px;
+        gap: 7px;
+    }
+
+    #lista-produtos .produto1 .informacao h1 {
+        font-size: 15px;
+        line-height: 1.3;
+        overflow-wrap: break-word;
+    }
+
+    #lista-produtos .produto1 .informacao p {
+        font-size: 11px;
+        line-height: 1.4;
+        margin: 0;
+    }
+
+    #lista-produtos .produto1 .rodape {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    #lista-produtos .produto1 .preco p {
+        font-size: 13px;
+    }
+
+    #lista-produtos .produto1 .remover-produto {
+        top: 7px;
+        right: 7px;
+        width: 26px;
+        height: 26px;
+        z-index: 2;
+    }
+
+    .subtotal {
+        margin-top: 12px;
+        padding: 11px;
+    }
+
+    .total {
+        margin-top: 12px;
+        padding: 20px 14px;
+    }
+
+    .total span {
+        font-size: 18px;
+    }
+
+    .pedido {
+        margin-top: 25px;
+        padding: 20px 15px;
+    }
+
+    .pedido h3 {
+        font-size: 20px;
+    }
+}
+
+/* Ajuste extra para celulares muito estreitos */
+@media (max-width: 360px) {
+    #lista-produtos .produto1 {
+        gap: 8px;
+        padding: 8px;
+    }
+
+    #lista-produtos .produto1 > img {
+        width: 78px;
+        height: 78px;
+        flex-basis: 78px;
+    }
+
+    #lista-produtos .produto1 .detalhes {
+        padding-right: 27px;
+        gap: 6px;
+    }
+
+    #lista-produtos .produto1 .informacao h1 {
+        font-size: 13px;
+    }
+
+    #lista-produtos .produto1 .informacao p {
+        font-size: 10px;
+    }
+
+    #lista-produtos .produto1 .rodape {
+        gap: 6px;
+    }
+
+    #lista-produtos .produto1 .preco p {
+        font-size: 12px;
+    }
+
+    .total {
+        padding: 16px 12px;
+    }
+}

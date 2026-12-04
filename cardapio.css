@@ -1,0 +1,456 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* HEADER */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background-color: #292141fa;
+    color: white;
+}
+
+header .food{
+    color: blueviolet;
+}
+
+header p{
+    color: #929191;  
+}
+
+header .carrinho{
+    background-color: blueviolet;
+    border: none;
+    border-radius: 10px;
+    width: 44px;
+    height: 44px;
+}
+
+
+
+/*Bateu a fome? */
+main{
+    background-color: #292141fa;
+    padding: 13px;
+    min-height: 100vh;
+}
+.topo2{
+    background-color: #272431;
+    border: 1px solid #6e637d;
+    border-radius: 16px;
+    padding: 20px;
+    margin-top: 1px;
+    
+}
+
+.bateu{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.topo2 h4{
+    color: #979797;
+}
+
+.topo2 h2{
+    color: white;
+}
+
+.topo2 p{
+    color: #b6b3b3;
+}
+
+/*PESQUISA*/
+.pesquisa{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #272431;
+    border: 1px solid #6e637d;
+    border-radius: 16px;
+    padding: 12px 16px;
+    margin-top: 12px;
+    height: 50px;
+}
+
+.pesquisa input{
+    color: white;
+    flex: 1;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    min-width: 0;
+}
+
+.pesquisa i{
+    color: #fff;
+}
+
+/*Cardsbase */
+
+.cardbase {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 20px;
+    overflow-x: auto;
+    padding: 2px 0 8px;
+    max-width: 100%;
+}
+
+.cardbase button {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+
+.cardbase button{
+    padding: 10px 18px;
+    border: 1px solid #6e637d;
+    border-radius: 10px;
+    color: rgb(206, 204, 204);
+    background-color: #272431;
+    cursor: pointer;
+}
+
+.cardbase button.ativo{
+    background-color: #6f42c1;
+    color: white;
+}
+
+.cardbase .todos{
+    background-color: #272431;
+    border: 1px solid #6e637d;
+    padding: 10px 18px;
+    cursor: pointer;
+}
+
+.cardbase .lanches{
+    background-color: #272431;
+    border: 1px solid #6e637d;
+    padding: 10px 18px;
+    cursor: pointer;
+}
+
+.cardbase .bebidas{
+    background-color: #272431;
+    border: 1px solid #6e637d;
+    padding: 10px 18px;
+    cursor: pointer;
+}
+
+.cardbase .doces{
+    background-color: #272431;
+    border: 1px solid #6e637d;
+    padding: 10px 18px;
+    cursor: pointer;
+}
+
+/*PRODUTOS*/
+.produto1{
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    background-color: #272431;
+    border: 1px solid #6e637d;
+    padding: 10px ;
+    border-radius: 16px;
+    margin-top: 20px;
+}
+
+.produto1 img{
+    width: 195px;
+    height: 195px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.detalhes{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 2px;
+    flex: 1;
+    min-width: 0;
+}
+
+.preco p{
+    color: #7d4dd6;
+    font-weight: bold;
+}
+
+.quantidade{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.quantidade .mais{
+    padding: 2px 8px;
+    background-color: #363244;
+    color: rgb(206, 204, 204);
+    border: 1px solid #6e637d;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.quantidade .menos{
+    padding: 2px 8px;
+    background-color: #363244;
+    color: rgb(206, 204, 204);
+    border: 1px solid #6e637d;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.quantidade span{
+    color: white;
+}
+
+.informacao h1{
+    color: white;
+}
+
+.informacao p{
+    color: rgb(206, 204, 204);
+}
+
+.adicionar{
+    margin-top: 4px;
+    padding: 10px 10px;
+    background-color: #363244;
+    color: rgb(206, 204, 204);
+    border: 1px solid #6e637d;
+    border-radius: 6px;
+    background-color: blueviolet;
+    cursor: pointer;
+}
+
+
+
+
+/* RESPONSIVIDADE - CELULAR */
+@media (max-width: 600px) {
+    .produto1 {
+        gap: 10px;
+        padding: 8px;
+    }
+
+    .produto1 img {
+        width: 125px;
+        height: 125px;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 12px;
+        flex-shrink: 0;
+        align-self: flex-start;
+    }
+
+    .informacao h1 {
+        font-size: 16px;
+        line-height: 1.3;
+    }
+
+    .informacao p {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    .bateu{
+        gap: 6px;
+    }
+
+    .controles-produto{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 13px;
+        width: 100%;
+    }
+
+    .adicionar{
+        margin-top: 0;
+        padding: 7px 6px;
+        font-size: 10px;
+        white-space: normal;
+        overflow-wrap: break-word;
+        text-align: center;
+        min-width: 0;
+        flex: 0 1 auto;
+    }
+
+    .detalhes{
+        min-height: 125px;
+    }
+}
+
+/* =========================================
+   DEVFOOD — AJUSTES RESPONSIVOS DO CARDÁPIO
+   ========================================= */
+
+/* Telas muito pequenas: até 360px */
+@media (max-width: 360px) {
+    #lista-produtos .produto1 {
+        align-items: flex-start;
+        gap: 9px;
+        padding: 8px;
+    }
+
+    #lista-produtos .produto1 > img {
+        width: 96px;
+        height: 96px;
+        flex: 0 0 96px;
+        object-fit: cover;
+    }
+
+    #lista-produtos .detalhes {
+        flex: 1;
+        min-width: 0;
+        min-height: 96px;
+        gap: 7px;
+    }
+
+    #lista-produtos .informacao h1 {
+        font-size: 14px;
+        line-height: 1.25;
+        overflow-wrap: break-word;
+    }
+
+    #lista-produtos .informacao p {
+        font-size: 11px;
+        line-height: 1.35;
+    }
+
+    #lista-produtos .preco p {
+        font-size: 13px;
+    }
+
+    #lista-produtos .controles-produto {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 7px;
+    }
+
+    #lista-produtos .quantidade {
+        gap: 6px;
+    }
+
+    #lista-produtos .adicionar {
+        font-size: 9px;
+        padding: 7px 8px;
+        white-space: normal;
+    }
+}
+
+/* Celulares compactos: 361px até 400px */
+@media (min-width: 361px) and (max-width: 400px) {
+    #lista-produtos .produto1 {
+        align-items: center;
+        gap: 10px;
+    }
+
+    #lista-produtos .produto1 > img {
+        width: 110px;
+        height: 110px;
+        flex: 0 0 110px;
+        object-fit: cover;
+    }
+
+    #lista-produtos .detalhes {
+        min-width: 0;
+        min-height: 110px;
+        gap: 7px;
+    }
+
+    #lista-produtos .informacao h1 {
+        font-size: 15px;
+        line-height: 1.25;
+    }
+
+    #lista-produtos .informacao p {
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+    #lista-produtos .controles-produto {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    #lista-produtos .adicionar {
+        font-size: 10px;
+        padding: 7px 9px;
+    }
+}
+
+/* Celulares maiores: 401px até 600px */
+@media (min-width: 401px) and (max-width: 600px) {
+    #lista-produtos .produto1 {
+        align-items: center;
+        gap: 14px;
+        padding: 12px;
+    }
+
+    #lista-produtos .produto1 > img {
+        width: 145px;
+        height: 145px;
+        flex: 0 0 145px;
+        object-fit: cover;
+    }
+
+    #lista-produtos .detalhes {
+        min-width: 0;
+        min-height: 145px;
+        gap: 9px;
+    }
+
+    #lista-produtos .informacao h1 {
+        font-size: 17px;
+        line-height: 1.3;
+    }
+
+    #lista-produtos .informacao p {
+        font-size: 13px;
+        line-height: 1.45;
+    }
+
+    #lista-produtos .preco p {
+        font-size: 15px;
+    }
+
+    #lista-produtos .controles-produto {
+        align-items: center;
+        gap: 10px;
+    }
+
+    #lista-produtos .adicionar {
+        font-size: 12px;
+        padding: 9px 11px;
+    }
+}
+
+@media (max-width: 360px) {
+    #lista-produtos .produto1 {
+        align-items: center;
+    }
+
+    #lista-produtos .produto1 > img {
+        width: 105px;
+        height: 105px;
+        flex-basis: 105px;
+    }
+
+    #lista-produtos .detalhes {
+        min-height: 105px;
+    }
+}

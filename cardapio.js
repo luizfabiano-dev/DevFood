@@ -32,18 +32,11 @@ const listaProdutos = [
     id: 4,
     nome: "Empada",
     descricao: "Empada com massa delicada e recheio saboroso.",
-    preco: 5,
+    preco: 2.5,
     imagem: "images/imgdevfood/empada-.jpg",
     categoria: "Salgados"
   },
-  {
-    id: 5,
-    nome: "Mini pizza",
-    descricao: "Mini pizza preparada com massa e recheio saboroso.",
-    preco: 7,
-    imagem: "images/imgdevfood/MINI-PIZZA.jpeg",
-    categoria: "Salgados"
-  },
+
 
   // BEBIDAS
   {
@@ -55,13 +48,13 @@ const listaProdutos = [
     categoria: "Bebidas"
   },
   {
-    id: 7,
-    nome: "Refrigerante",
-    descricao: "Refrigerante gelado para acompanhar seu lanche.",
-    preco: 5,
-    imagem: "images/imgdevfood/D_NQ_NP_780306-MLB108185854987_032026-O-refrigerante-lata-coca-cola-310ml-varios-sabores-fardo-com-6.webp",
-    categoria: "Bebidas"
-  },
+  id: 7,
+  nome: "Refrigerante",
+  descricao: "Refrigerante gelado para acompanhar seu lanche.",
+  preco: 3,
+  imagem: "images/imgdevfood/guarana.webp",
+  categoria: "Bebidas"
+},
 
   // DOCES
   {
@@ -72,6 +65,16 @@ const listaProdutos = [
     imagem: "images/imgdevfood/bolo-pote.jpeg",
     categoria: "Doces"
   },
+
+  {
+  id: 9,
+  nome: "Coca-Cola",
+  descricao: "Coca-Cola gelada, perfeita para acompanhar seu lanche.",
+  preco: 3.5,
+  imagem: "images/imgdevfood/D_NQ_NP_780306-MLB108185854987_032026-O-refrigerante-lata-coca-cola-310ml-varios-sabores-fardo-com-6.webp",
+  categoria: "Bebidas"
+},
+
   {
     id: 10,
     nome: "Brownie",
@@ -84,7 +87,7 @@ const listaProdutos = [
     id: 12,
     nome: "Pudim",
     descricao: "Pudim cremoso, uma sobremesa clássica e deliciosa.",
-    preco: 4,
+    preco: 5,
     imagem: "images/imgdevfood/Pudim-No-Pote-De-Leite-06-12-1.jpeg",
     categoria: "Doces"
   }
